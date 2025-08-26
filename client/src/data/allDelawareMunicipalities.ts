@@ -1,22 +1,16 @@
-import { NEW_CASTLE_COUNTY_MUNICIPALITIES, Municipality as NewCastleMunicipality } from './newCastleCountyMunicipalities';
-import { KENT_COUNTY_MUNICIPALITIES, Municipality as KentMunicipality } from './kentCountyMunicipalities';
-import { SUSSEX_COUNTY_MUNICIPALITIES, Municipality as SussexMunicipality } from './sussexCountyMunicipalities';
+import { BETHANY_BEACH_AREA_MUNICIPALITIES, Municipality } from './bethanyBeachAreaMunicipalities';
 
-// Unified municipality interface
-export type Municipality = NewCastleMunicipality & KentMunicipality & SussexMunicipality;
+// Re-export Municipality type
+export type { Municipality };
 
-// All Delaware municipalities by county
-export const ALL_DELAWARE_MUNICIPALITIES = {
-  'New Castle': NEW_CASTLE_COUNTY_MUNICIPALITIES,
-  'Kent': KENT_COUNTY_MUNICIPALITIES,
-  'Sussex': SUSSEX_COUNTY_MUNICIPALITIES
+// Bethany Beach Area municipalities (replacing statewide coverage)
+export const ALL_BETHANY_AREA_MUNICIPALITIES = {
+  'Bethany Beach Area': BETHANY_BEACH_AREA_MUNICIPALITIES
 };
 
-// Flattened list of all municipalities
+// Flattened list of all Bethany Beach area municipalities
 export const DELAWARE_MUNICIPALITIES_LIST = [
-  ...NEW_CASTLE_COUNTY_MUNICIPALITIES,
-  ...KENT_COUNTY_MUNICIPALITIES,
-  ...SUSSEX_COUNTY_MUNICIPALITIES
+  ...BETHANY_BEACH_AREA_MUNICIPALITIES
 ];
 
 // Helper function to get municipality by slug
@@ -24,7 +18,7 @@ export const getMunicipalityBySlug = (slug: string): Municipality | undefined =>
   return DELAWARE_MUNICIPALITIES_LIST.find(municipality => municipality.slug === slug);
 };
 
-// Helper function to get municipalities by county
-export const getMunicipalitiesByCounty = (countyName: 'New Castle' | 'Kent' | 'Sussex'): Municipality[] => {
-  return ALL_DELAWARE_MUNICIPALITIES[countyName];
+// Helper function to get municipalities by area
+export const getMunicipalitiesByArea = (areaName: 'Bethany Beach Area'): Municipality[] => {
+  return ALL_BETHANY_AREA_MUNICIPALITIES[areaName];
 };

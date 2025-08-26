@@ -19,13 +19,13 @@ export default function LocationSchema({
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Delaware Golf Carts - ${municipalityName} ${municipalityType}`,
+      "name": `Bethany Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Delaware. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://delawaregolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
-      "image": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
+      "url": `https://bethanygolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "logo": "https://bethanygolfcarts.com/attached_assets/Bethany Golf Carts_logo.png",
+      "image": "https://bethanygolfcarts.com/attached_assets/Bethany Golf Carts_logo.png",
       "telephone": "1-844-844-6638",
-      "email": "info@delawaregolfcarts.com",
+      "email": "info@bethanygolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,

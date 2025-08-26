@@ -36,14 +36,14 @@ export default function Navigation() {
             <div className="rounded-lg">
               <img 
                 src="/attached_assets/Delaware Golf Carts_1756222749921.png" 
-                alt="Delaware Golf Carts Logo" 
+                alt="Bethany Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  DELAWARE<br />
+                  BETHANY<br />
                   GOLF CARTS
                 </div>
               </div>
@@ -67,26 +67,41 @@ export default function Navigation() {
                 </Link>
               ))}
               
-              {/* Counties Dropdown */}
+              {/* Beach Areas Dropdown */}
               <DropdownMenu>
                 <DropdownMenuTrigger className="flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors">
-                  Counties
+                  Beach Areas
                   <ChevronDown className="ml-1 h-4 w-4" />
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/new-castle-county-golf-carts" className="w-full">
-                      New Castle County
+                    <Link href="/bethany-beach-golf-carts" className="w-full">
+                      Bethany Beach
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/kent-county-golf-carts" className="w-full">
-                      Kent County
+                    <Link href="/south-bethany-golf-carts" className="w-full">
+                      South Bethany
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/sussex-county-golf-carts" className="w-full">
-                      Sussex County
+                    <Link href="/fenwick-island-golf-carts" className="w-full">
+                      Fenwick Island
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/ocean-view-golf-carts" className="w-full">
+                      Ocean View
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/millville-golf-carts" className="w-full">
+                      Millville
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/dagsboro-golf-carts" className="w-full">
+                      Dagsboro
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -153,31 +168,52 @@ export default function Navigation() {
                     </Link>
                   ))}
                   
-                  {/* Mobile Counties Section */}
+                  {/* Mobile Beach Areas Section */}
                   <div className="border-t pt-4">
                     <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">
-                      Counties
+                      Beach Areas
                     </div>
                     <Link
-                      href="/new-castle-county-golf-carts"
+                      href="/bethany-beach-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      New Castle County
+                      Bethany Beach
                     </Link>
                     <Link
-                      href="/kent-county-golf-carts"
+                      href="/south-bethany-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Kent County
+                      South Bethany
                     </Link>
                     <Link
-                      href="/sussex-county-golf-carts"
+                      href="/fenwick-island-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Sussex County
+                      Fenwick Island
+                    </Link>
+                    <Link
+                      href="/ocean-view-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Ocean View
+                    </Link>
+                    <Link
+                      href="/millville-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Millville
+                    </Link>
+                    <Link
+                      href="/dagsboro-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Dagsboro
                     </Link>
                   </div>
                   
