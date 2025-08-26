@@ -5,7 +5,7 @@ import { MapPin, Phone, Mail, Clock, Star, Shield, Truck, ArrowRight } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { generateSimpleDelawareMapsEmbed } from "@/utils/delawareGoogleMaps";
+import { generateSimpleBethanyBeachMapsEmbed } from "@/utils/delawareGoogleMaps";
 import type { Municipality } from "@/data/bethanyBeachAreaMunicipalities";
 
 interface LocationPageProps {
@@ -215,7 +215,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">All of Delaware</p>
+                          <p className="text-gray-600">Bethany Beach Area</p>
                         </div>
                       </div>
                     </div>
@@ -225,7 +225,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               
               <div className="w-full h-96 rounded-lg shadow-lg overflow-hidden">
                 <iframe
-                  src={generateSimpleDelawareMapsEmbed(name, municipality.coordinates)}
+                  src={generateSimpleBethanyBeachMapsEmbed(name, municipality.coordinates)}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -246,8 +246,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Delaware.
+              Contact Bethany Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and the Bethany Beach area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
