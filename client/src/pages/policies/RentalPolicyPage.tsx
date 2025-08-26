@@ -5,9 +5,9 @@ export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Lackawanna County Golf Carts"
-        description="Complete golf cart rental policy for Lackawanna County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals."
-        keywords="rental policy, golf cart rental, Lackawanna County rentals, Pennsylvania golf cart rental policy"
+        title="Rental Policy | Bethany Golf Carts"
+        description="Complete golf cart rental policy for Bethany Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Delaware golf cart rentals."
+        keywords="rental policy, golf cart rental, Bethany Beach rentals, Delaware golf cart rental policy"
       />
       
       {/* Hero Section */}
@@ -17,7 +17,7 @@ export default function RentalPolicyPage() {
             Rental Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Complete golf cart rental terms, requirements, and responsibilities for Lackawanna County, Pennsylvania.
+            Complete golf cart rental terms, requirements, and responsibilities for the Bethany Beach area, Delaware.
           </p>
         </div>
       </section>

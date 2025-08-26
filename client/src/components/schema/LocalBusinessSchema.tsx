@@ -24,22 +24,22 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Lackawanna County Golf Carts",
-  description = "Premier golf cart dealership in Lackawanna County, Pennsylvania specializing in electric golf carts, sales, service, rentals, and financing.",
+  name = "Bethany Golf Carts",
+  description = "Premier golf cart dealership in the Bethany Beach area, Delaware specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "123 Golf Cart Lane",
-    addressLocality: "Scranton",
-    addressRegion: "PA",
-    postalCode: "18229",
+    streetAddress: "123 Coastal Highway",
+    addressLocality: "Bethany Beach",
+    addressRegion: "DE",
+    postalCode: "19930",
     addressCountry: "US"
   },
   geo = {
-    latitude: "41.4084",
-    longitude: "-75.6624"
+    latitude: "38.5407",
+    longitude: "-75.0635"
   },
   telephone = "1-844-844-6638",
-  email = "info@lackawannagolfcarts.com",
-  url = "https://lackawannagolfcarts.com",
+  email = "info@bethanygolfcarts.com",
+  url = "https://bethanygolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -47,7 +47,7 @@ export default function LocalBusinessSchema({
   ],
   paymentAccepted = ["Cash", "Credit Card", "Debit Card", "Check", "Financing"],
   businessType = "Golf Cart Dealership",
-  areaServed = "Lackawanna County, PA"
+  areaServed = "Bethany Beach Area, DE"
 }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://lackawannagolfcarts.com/logo.png",
+        "url": "https://bethanygolfcarts.com/logo.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://lackawannagolfcarts.com/logo.png",
+        "url": "https://bethanygolfcarts.com/logo.png",
         "width": 400,
         "height": 400
       },

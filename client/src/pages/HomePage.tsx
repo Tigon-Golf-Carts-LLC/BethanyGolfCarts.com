@@ -10,8 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { DELAWARE_MUNICIPALITIES_LIST, type Municipality } from "@/data/allDelawareMunicipalities";
-import { DELAWARE_COUNTIES } from "@/data/delawareCounties";
+import { BETHANY_BEACH_AREA_MUNICIPALITIES, type Municipality } from "@/data/bethanyBeachAreaMunicipalities";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -366,13 +365,13 @@ export default function HomePage() {
             <div className="relative order-1 lg:order-2">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99351.52!2d-75.3400!3d38.6800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b8e3c0b8c3b3d7%3A0x6f5e8c5e8c5e8c5e!2sSussex%20County%2C%20DE%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50000!2d-75.0635!3d38.5407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f12!3m3!1m2!1s0x0%3A0x0!2zBethany%20Beach%2C%20DE!5e0!3m2!1sen!2sus!4v1756234200000!5m2!1sen!2sus" 
                   className="w-full h-64 md:h-80 lg:h-96"
                   style={{border: 0}} 
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Sussex County, DE Map"
+                  title="Bethany Beach Area Map"
                 />
               </div>
             </div>
@@ -380,18 +379,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Lackawanna County Municipalities Section */}
+      {/* Bethany Beach Area Communities Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Delaware Municipality
+            Golf Carts for Every Bethany Beach Community
           </h2>
           <p className="text-xl text-gray-600 mb-12">
-            Professional golf cart services delivered to your town or city throughout New Castle, Kent, and Sussex Counties
+            Professional golf cart services delivered to your town or beach community throughout the Bethany Beach area
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
             {/* Complete Lackawanna County Municipality List - dynamically generated */}
-            {DELAWARE_MUNICIPALITIES_LIST.slice(0, 24).map((municipality: Municipality) => (
+            {BETHANY_BEACH_AREA_MUNICIPALITIES.slice(0, 12).map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -405,7 +404,7 @@ export default function HomePage() {
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {DELAWARE_MUNICIPALITIES_LIST.length} Delaware municipalities! Professional golf cart sales, service, and rentals delivered throughout all three Delaware counties.
+            Serving all {BETHANY_BEACH_AREA_MUNICIPALITIES.length} Bethany Beach area communities! Professional golf cart sales, service, and rentals delivered throughout the Delaware coast.
           </p>
         </div>
       </section>
@@ -423,16 +422,16 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">New Castle County</h3>
-              <p className="text-sm text-gray-600 mb-2">Wilmington, Newark, Middletown and all municipalities</p>
-              <p className="text-theme-orange font-semibold">Northern Delaware</p>
+              <h3 className="font-semibold text-gray-900 mb-2">Beach Communities</h3>
+              <p className="text-sm text-gray-600 mb-2">Bethany Beach, South Bethany, Fenwick Island and Ocean View</p>
+              <p className="text-theme-orange font-semibold">Coastal Delaware</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Kent County</h3>
-              <p className="text-sm text-gray-600 mb-2">Dover, Milford, and all central Delaware towns</p>
-              <p className="text-theme-orange font-semibold">Central Delaware</p>
+              <h3 className="font-semibold text-gray-900 mb-2">Inland Towns</h3>
+              <p className="text-sm text-gray-600 mb-2">Millville, Dagsboro, Frankford and Selbyville</p>
+              <p className="text-theme-orange font-semibold">Bethany Area</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">

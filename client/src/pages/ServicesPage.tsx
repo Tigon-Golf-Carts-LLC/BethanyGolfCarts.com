@@ -51,7 +51,7 @@ export default function ServicesPage() {
       description: "Convenient delivery and pickup services throughout our service area",
       features: [
         "Free local delivery",
-        "Statewide delivery available",
+        "Bethany Beach area delivery available",
         "Service pickup and return",
         "Emergency roadside assistance",
         "Scheduled maintenance pickup"

@@ -5,9 +5,9 @@ export default function CorrectionsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Corrections Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
-        keywords="corrections policy, content accuracy, Lackawanna County golf carts, information corrections"
+        title="Corrections Policy | Bethany Golf Carts"
+        description="Learn about Bethany Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
+        keywords="corrections policy, content accuracy, Bethany golf carts, information corrections"
       />
       
       {/* Hero Section */}
@@ -33,7 +33,7 @@ export default function CorrectionsPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Accuracy</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts is committed to providing accurate, up-to-date information across 
+                Bethany Golf Carts is committed to providing accurate, up-to-date information across 
                 all our communications channels. When errors occur, we take immediate action to correct 
                 them transparently and prevent similar issues in the future.
               </p>

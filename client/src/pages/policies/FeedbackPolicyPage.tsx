@@ -5,9 +5,9 @@ export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Lackawanna County Golf Carts"
-        description="Learn how to provide feedback to Lackawanna County Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Pennsylvania."
-        keywords="feedback policy, customer feedback, Lackawanna County golf carts, customer service policy"
+        title="Feedback Policy | Bethany Golf Carts"
+        description="Learn how to provide feedback to Bethany Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Delaware."
+        keywords="feedback policy, customer feedback, Bethany golf carts, customer service policy"
       />
       
       {/* Hero Section */}
@@ -17,7 +17,7 @@ export default function FeedbackPolicyPage() {
             Feedback Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Your feedback drives our continuous improvement and helps us provide exceptional service throughout Pennsylvania.
+            Your feedback drives our continuous improvement and helps us provide exceptional service throughout the Bethany Beach area.
           </p>
         </div>
       </section>
@@ -33,9 +33,9 @@ export default function FeedbackPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Customer Feedback</h2>
               <p className="mb-6">
-                At Lackawanna County Golf Carts, we value every customer's voice. Your feedback drives our 
+                At Bethany Golf Carts, we value every customer's voice. Your feedback drives our 
                 continuous improvement efforts and helps us provide exceptional service throughout 
-                Pennsylvania. This policy outlines how we collect, process, and act on customer feedback.
+                the Bethany Beach area. This policy outlines how we collect, process, and act on customer feedback.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Types of Feedback We Welcome</h2>
