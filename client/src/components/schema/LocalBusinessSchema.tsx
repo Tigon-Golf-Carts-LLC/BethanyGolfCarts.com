@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://bethanygolfcarts.com/logo.png",
+        "url": "https://bethanygolfcarts.com/attached_assets/Bethany Golf Carts (1)_1756297113951.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://bethanygolfcarts.com/logo.png",
+        "url": "https://bethanygolfcarts.com/attached_assets/Bethany Golf Carts (1)_1756297113951.png",
         "width": 400,
         "height": 400
       },

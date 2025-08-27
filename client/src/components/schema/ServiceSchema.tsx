@@ -18,8 +18,8 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Lackawanna County Golf Carts",
-  areaServed = "Luzerne County, PA",
+  provider = "Bethany Golf Carts",
+  areaServed = "Bethany Beach Area, DE",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []
 }: ServiceSchemaProps) {
@@ -34,16 +34,16 @@ export default function ServiceSchema({
         "@type": "LocalBusiness",
         "name": provider,
         "telephone": "1-844-844-6638",
-        "email": "info@lackawannagolfcarts.com",
+        "email": "info@bethanygolfcarts.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Jim Thorpe",
-          "addressRegion": "PA",
+          "addressLocality": "Bethany Beach",
+          "addressRegion": "DE",
           "addressCountry": "US"
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://lackawannagolfcarts.com/logo.png"
+          "url": "https://bethanygolfcarts.com/attached_assets/Bethany Golf Carts (1)_1756297113951.png"
         }
       },
       "areaServed": {
@@ -52,7 +52,7 @@ export default function ServiceSchema({
       },
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
-        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://lackawannagolfcarts.com" : undefined,
+        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://bethanygolfcarts.com" : undefined,
         "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
       })),
       ...(offers.length > 0 && {

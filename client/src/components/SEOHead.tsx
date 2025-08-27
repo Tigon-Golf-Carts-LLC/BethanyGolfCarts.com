@@ -16,7 +16,7 @@ export default function SEOHead({
   keywords = "golf carts, Sussex County, electric golf carts, golf cart sales, golf cart service, Rehoboth Beach golf carts, Delaware golf carts", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
+  ogImage = "/attached_assets/Bethany Golf Carts (1)_1756297113951.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingFavicon.setAttribute("href", "/attached_assets/Bethany Golf Carts (1)_1756297113951.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      favicon.href = "/attached_assets/Bethany Golf Carts (1)_1756297113951.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/Bethany Golf Carts (1)_1756297113951.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      appleIcon.href = "/attached_assets/Bethany Golf Carts (1)_1756297113951.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -97,8 +97,8 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://delawaregolfcarts.com${ogImage}`);
-    updateOGTag("og:site_name", "Delaware Golf Carts");
+    updateOGTag("og:image", `https://bethanygolfcarts.com${ogImage}`);
+    updateOGTag("og:site_name", "Bethany Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -120,16 +120,16 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://delawaregolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@delawaregolfcarts");
-    updateTwitterTag("twitter:creator", "@delawaregolfcarts");
+    updateTwitterTag("twitter:image", `https://bethanygolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@bethanygolfcarts");
+    updateTwitterTag("twitter:creator", "@bethanygolfcarts");
 
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Delaware Golf Carts - ${townName}`,
+        "name": `Bethany Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
@@ -138,16 +138,16 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@delawaregolfcarts.com",
+        "email": "info@bethanygolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
-        "image": `https://delawaregolfcarts.com${ogImage}`,
+        "logo": "https://bethanygolfcarts.com/attached_assets/Bethany Golf Carts (1)_1756297113951.png",
+        "image": `https://bethanygolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
             "@type": "GeoCoordinates",
-            "latitude": "39.1612",
-            "longitude": "-75.5264"
+            "latitude": "38.5407",
+            "longitude": "-75.0635"
           },
           "geoRadius": "50000"
         },
@@ -201,8 +201,8 @@ export default function SEOHead({
         },
         "priceRange": "$$",
         "sameAs": [
-          "https://www.facebook.com/delawaregolfcarts/",
-          "https://www.pinterest.com/delawaregolfcarts/"
+          "https://www.facebook.com/bethanygolfcarts/",
+          "https://www.pinterest.com/bethanygolfcarts/"
         ]
       };
 

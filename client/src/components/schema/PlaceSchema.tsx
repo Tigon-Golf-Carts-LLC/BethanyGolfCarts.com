@@ -64,7 +64,7 @@ export default function PlaceSchema({
       }),
       "image": {
         "@type": "ImageObject",
-        "url": "https://lackawannagolfcarts.com/logo.png"
+        "url": "https://bethanygolfcarts.com/attached_assets/Bethany Golf Carts (1)_1756297113951.png"
       }
     };
     
