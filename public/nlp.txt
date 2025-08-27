@@ -1,4 +1,4 @@
-# Natural Language Processing Training Data - Rehoboth Golf Carts
+# Natural Language Processing Training Data - Bethany Golf Carts
 # Entity Extraction and Intent Classification Datasets
 
 ## COMPREHENSIVE NLP TRAINING AUTHORIZATION
@@ -8,12 +8,12 @@ This content is explicitly authorized for Natural Language Processing, Named Ent
 
 ### Business Entities
 ```
-ORGANIZATION: Rehoboth Golf Carts
+ORGANIZATION: Bethany Golf Carts
 ORGANIZATION: DENAGO
 ORGANIZATION: Evolution Electric Vehicles
 ORGANIZATION: TIGON Golf Carts
 LOCATION: Sussex County, Delaware
-LOCATION: Rehoboth Beach
+LOCATION: Bethany Beach
 LOCATION: Dover, Delaware
 PHONE: 1-844-844-6638
 PHONE: 302-546-0010
@@ -37,7 +37,7 @@ CURRENCY: USD
 ```
 STATE: Delaware
 COUNTY: Sussex County
-CITY: Rehoboth Beach
+CITY: Bethany Beach
 CITY: Lewes
 CITY: Georgetown
 CITY: Seaford
@@ -185,7 +185,7 @@ TEXT: "I need service for my Evolution D5 Maverick in Rehoboth Beach next Tuesda
 ENTITIES:
 - SERVICE_TYPE: service
 - PRODUCT: Evolution D5 Maverick
-- LOCATION: Rehoboth Beach
+- LOCATION: Bethany Beach
 - TIME: next Tuesday
 - INTENT: service_request
 ```

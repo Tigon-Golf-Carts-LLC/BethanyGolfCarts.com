@@ -31,7 +31,6 @@ export const SUSSEX_COUNTY_MUNICIPALITIES: Municipality[] = [
   { name: 'Millville', type: 'Town', slug: 'millville', url: '/millville-golf-carts', population: 617, coordinates: { lat: 38.5451, lng: -75.1221 } },
   { name: 'Milton', type: 'Town', slug: 'milton', url: '/milton-golf-carts', population: 3282, coordinates: { lat: 38.7773, lng: -75.3099 } },
   { name: 'Ocean View', type: 'Town', slug: 'ocean-view', url: '/ocean-view-golf-carts', population: 2230, coordinates: { lat: 38.5426, lng: -75.0904 } },
-  { name: 'Rehoboth Beach', type: 'City', slug: 'rehoboth-beach', url: '/rehoboth-beach-golf-carts', population: 1108, coordinates: { lat: 38.7095, lng: -75.0765 } },
   { name: 'Seaford', type: 'City', slug: 'seaford', url: '/seaford-golf-carts', population: 8421, coordinates: { lat: 38.6412, lng: -75.6110 } },
   { name: 'Selbyville', type: 'Town', slug: 'selbyville', url: '/selbyville-golf-carts', population: 2731, coordinates: { lat: 38.4582, lng: -75.2235 } },
   { name: 'Slaughter Beach', type: 'Town', slug: 'slaughter-beach', url: '/slaughter-beach-golf-carts', population: 207, coordinates: { lat: 38.8573, lng: -75.3065 } },

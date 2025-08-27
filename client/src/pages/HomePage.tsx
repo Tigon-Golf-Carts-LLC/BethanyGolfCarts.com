@@ -332,13 +332,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* About Rehoboth Golf Carts Section */}
+      {/* About Bethany Golf Carts Section */}
       <section className="py-12 md:py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Rehoboth Golf Carts
+                About Bethany Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
                 With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Sussex County and surrounding Delaware areas.
@@ -437,7 +437,7 @@ export default function HomePage() {
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Sussex County</h3>
-              <p className="text-sm text-gray-600 mb-2">Rehoboth Beach, Georgetown, and coastal communities</p>
+              <p className="text-sm text-gray-600 mb-2">Bethany Beach, Ocean View, and coastal communities</p>
               <p className="text-theme-orange font-semibold">Southern Delaware</p>
             </div>
           </div>

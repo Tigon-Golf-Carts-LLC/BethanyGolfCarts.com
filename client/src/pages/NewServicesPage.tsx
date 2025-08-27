@@ -41,10 +41,10 @@ export default function NewServicesPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Services & Repair | Rehoboth Golf Carts"
+        title="Golf Cart Services & Repair | Bethany Golf Carts"
         description="Professional golf cart services including maintenance, repair, battery service, and custom modifications. Serving Sussex County, Delaware with certified technicians."
         keywords="golf cart service, golf cart repair, battery replacement, maintenance, Sussex County, Delaware golf cart service"
-        canonicalUrl="https://rehobothgolfcarts.com/services"
+        canonicalUrl="https://bethanygolfcarts.com/services"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />

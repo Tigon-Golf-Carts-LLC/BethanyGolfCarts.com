@@ -13,7 +13,7 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Sussex County, electric golf carts, golf cart sales, golf cart service, Rehoboth Beach golf carts, Delaware golf carts", 
+  keywords = "golf carts, Bethany Beach area, electric golf carts, golf cart sales, golf cart service, Bethany Beach golf carts, coastal Delaware golf carts", 
   canonicalUrl,
   townName,
   ogImage = "/attached_assets/Bethany Golf Carts (1)_1756297113951.png",

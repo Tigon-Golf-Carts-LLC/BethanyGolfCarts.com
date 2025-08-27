@@ -112,7 +112,7 @@ export default function NewAboutPage() {
                   <p>
                     Delaware stands as a unique state with just three counties, encompassing 
                     everything from Wilmington's urban energy in New Castle County to Dover's political center in Kent County, and from the 
-                    famous resort communities of Rehoboth Beach and Bethany Beach to historic towns like Lewes and New Castle.
+                    famous resort communities of Bethany Beach and Fenwick Island to historic towns like Lewes and New Castle.
                   </p>
                   <p>
                     Delaware holds a special place in American history as the "First State" to ratify the Constitution, with communities like Lewes being 
@@ -122,7 +122,7 @@ export default function NewAboutPage() {
                   </p>
                   <p>
                     With Delaware's excellent highway system including I-95, Route 1, and Route 13, 
-                    and the state's beautiful coastal and inland communities from Wilmington to Rehoboth Beach, Delaware attracts residents and visitors who 
+                    and the state's beautiful coastal and inland communities from Wilmington to Bethany Beach, Delaware attracts residents and visitors who 
                     demand excellence in every aspect of their lives—including their golf cart experience.
                   </p>
                   <p>
@@ -268,7 +268,7 @@ export default function NewAboutPage() {
                   <CardTitle>Delaware Coastal Region</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Rehoboth Beach, Bethany Beach, Lewes, and all coastal communities</p>
+                  <p className="text-gray-600 mb-4">Bethany Beach, Ocean View, Lewes, and all coastal communities</p>
                   <Badge variant="secondary">9 Municipalities</Badge>
                 </CardContent>
               </Card>

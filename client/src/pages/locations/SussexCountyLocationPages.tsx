@@ -82,9 +82,6 @@ export const OceanViewPage = () => (
   <LocationPageTemplate municipality={SUSSEX_COUNTY_MUNICIPALITIES.find(m => m.slug === 'ocean-view')!} />
 );
 
-export const RehobothBeachPage = () => (
-  <LocationPageTemplate municipality={SUSSEX_COUNTY_MUNICIPALITIES.find(m => m.slug === 'rehoboth-beach')!} />
-);
 
 export const SeafordPage = () => (
   <LocationPageTemplate municipality={SUSSEX_COUNTY_MUNICIPALITIES.find(m => m.slug === 'seaford')!} />
