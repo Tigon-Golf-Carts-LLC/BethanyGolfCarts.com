@@ -222,19 +222,21 @@ Allow: /
 Crawl-delay: 0
 
 # SITEMAP LOCATIONS
-Sitemap: https://delawaregolfcarts.com/sitemap.xml
-Sitemap: https://delawaregolfcarts.com/public/sitemap.xml
+Sitemap: https://bethanygolfcarts.com/sitemap.xml
+Sitemap: https://bethanygolfcarts.com/llms.txt
+Sitemap: https://bethanygolfcarts.com/ai.txt
+Sitemap: https://bethanygolfcarts.com/seo.txt
 
 # BUSINESS INFORMATION
-# Company: Delaware Golf Carts
+# Company: Bethany Golf Carts
 # Industry: Electric Golf Carts & Low Speed Vehicles
-# Service Area: All Delaware Counties (New Castle, Kent, Sussex)
+# Service Area: Bethany Beach Area, Coastal Delaware
 # Primary Brands: DENAGO, Evolution Electric Vehicles
-# Location: Delaware, serving all 57 municipalities statewide
+# Location: Bethany Beach, Delaware, serving coastal Delaware communities
 # Phone: 1-844-844-6638
-# Website: https://delawaregolfcarts.com
+# Website: https://bethanygolfcarts.com
 # Analytics: Google Analytics G-DTDH7LVGPN, Google Tag Manager GTM-NG5LKDC2
-# Geographic Coverage: All 57 Delaware municipalities across 3 counties
-# Vehicle Inventory: 35+ DENAGO & Evolution models
+# Geographic Coverage: Bethany Beach area coastal communities
+# Vehicle Inventory: 17+ DENAGO & Evolution models
 # Services: Sales, Rentals, Service, Parts, Financing
-# Special Features: Street-legal LSVs, Custom configurations, Mobile service
+# Special Features: Beach-friendly LSVs, Coastal configurations, Local service
