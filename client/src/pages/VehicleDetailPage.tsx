@@ -100,7 +100,7 @@ export default function VehicleDetailPage() {
       <Helmet>
         <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Lackawanna County Golf Carts</title>
         <meta name="description" content={`${vehicle.name} for sale at Lackawanna County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
-        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Luzerne County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
+        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Bethany Beach golf carts, Bethany Golf Carts Delaware, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
         <link rel="canonical" href={`https://lackawannagolfcarts.com/vehicle/${vehicle.id}`} />
         
         {/* Open Graph */}

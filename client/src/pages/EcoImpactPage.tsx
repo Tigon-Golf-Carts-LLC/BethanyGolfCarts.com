@@ -70,11 +70,11 @@ export default function EcoImpactPage() {
         <title>Eco-Impact Calculator - Environmental Benefits | Lackawanna County Golf Carts</title>
         <meta 
           name="description" 
-          content="Calculate your environmental impact and savings with electric golf carts. See CO₂ reduction, fuel savings, and carbon offset benefits. Free eco-impact calculator for Luzerne County." 
+          content="Calculate your environmental impact and savings with electric golf carts. See CO₂ reduction, fuel savings, and carbon offset benefits. Free eco-impact calculator for Bethany Beach area." 
         />
         <meta 
           name="keywords" 
-          content="eco impact calculator, electric golf cart environmental benefits, carbon footprint reduction, CO2 savings, sustainable transportation Luzerne County, green golf carts Pennsylvania" 
+          content="eco impact calculator, electric golf cart environmental benefits, carbon footprint reduction, CO2 savings, sustainable transportation Bethany Beach Delaware, green golf carts coastal Delaware" 
         />
         <link rel="canonical" href="https://lackawannagolfcarts.com/eco-impact" />
         

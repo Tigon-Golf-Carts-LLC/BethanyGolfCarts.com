@@ -361,7 +361,7 @@ export default function NewAboutPage() {
                   <CardTitle>Service Area</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600">All 24 Luzerne County municipalities plus delivery service</p>
+                  <p className="text-gray-600">Bethany Beach area communities plus delivery service</p>
                 </CardContent>
               </Card>
             </div>

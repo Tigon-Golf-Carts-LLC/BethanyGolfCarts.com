@@ -10,7 +10,7 @@ export default function DenagoEvCityPage() {
       price="$15,000"
       image={denagoEvCityImage}
       seoTitle="DENAGO EV CITY - Urban Electric Golf Cart | Lackawanna County Golf Carts"
-      seoDescription="Discover the DENAGO EV CITY electric golf cart in Luzerne County, PA. Street legal ready urban mobility with sleek design and efficient performance. Sales, service & delivery."
+      seoDescription="Discover the DENAGO EV CITY electric golf cart in the Bethany Beach area, Delaware. Street legal ready urban mobility with sleek design and efficient performance. Sales, service & delivery."
       seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Lackawanna County, Pennsylvania, electric vehicle"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/denago-ev-city"
       seats="2"
@@ -27,7 +27,7 @@ export default function DenagoEvCityPage() {
         "Digital Display",
         "Comfortable Seating"
       ]}
-      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Luzerne County's urban environments."
+      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Bethany Beach area communities."
       tigoUrl="https://tigongolfcarts.com/denago-ev/city/"
     />
   );

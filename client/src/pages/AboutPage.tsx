@@ -256,11 +256,11 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-4xl font-bold mb-6 text-gray-900">Serving Luzerne County</h2>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">Serving the Bethany Beach Area</h2>
               <p className="text-lg text-gray-600 mb-6">
-                From our locations serving Luzerne County and beyond, we proudly serve customers throughout 
-                the Pocono Mountains region. Our commitment to quality service extends across our 
-                entire service area with multiple convenient locations.
+                From our service to the Bethany Beach area and surrounding coastal Delaware communities, we proudly serve customers throughout 
+                the Delaware shore region. Our commitment to quality service extends across our 
+                entire coastal service area with convenient local support.
               </p>
               <div className="space-y-4 mb-6">
                 <div className="flex items-center gap-4">
@@ -288,20 +288,20 @@ export default function AboutPage() {
             {/* Google Maps Embed - Mobile Responsive */}
             <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d195876.91772958!2d-76.1273!3d41.2451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c5c8b59ab6d6bd%3A0x1c7e1e8e8e8e8e8e!2sLuzerne%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753817570000!5m2!1sen!2sus" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25080.1!2d-75.0557!3d38.5390!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c1949a9a9a9a9a%3A0x9a9a9a9a9a9a9a9a!2sBethany%20Beach%2C%20DE%2C%20USA!5e0!3m2!1sen!2sus!4v1753817570000!5m2!1sen!2sus" 
                 className="w-full h-64 sm:h-80 md:h-96"
                 style={{border:0}}
                 allowFullScreen 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Luzerne County, PA Map"
+                title="Bethany Beach, DE Area Map"
               />
             </div>
           </div>
 
           {/* Towns List Below Map */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
-            <h3 className="text-xl font-semibold mb-4 text-center">Luzerne County Municipalities We Serve</h3>
+            <h3 className="text-xl font-semibold mb-4 text-center">Bethany Beach Area Communities We Serve</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 text-sm text-gray-700">
               {[
                 "Banks Township", "Beaver Meadows", "Bowmanstown", "East Side", "Hauto", "Jim Thorpe",

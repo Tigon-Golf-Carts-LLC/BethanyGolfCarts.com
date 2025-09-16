@@ -58,8 +58,8 @@ const getGoogleMapsEmbedUrl = (townName: string, townType: string): string => {
     'tuckerton_borough': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12400.3!2d-74.3387!3d39.6043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c186z9z9z9z9z9%3A0xz9z9z9z9z9z9z9z9!2sTuckerton%2C%20NJ!5e0!3m2!1sen!2sus!4v1753141300032!5m2!1sen!2sus',
   };
   
-  // Return specific map or fallback to generic Luzerne County embed for smaller towns
-  return townMaps[townKey] || `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d195876.91772958!2d-76.1273!3d41.2451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c5c8b59ab6d6bd%3A0x1c7e1e8e8e8e8e8e!2s${encodeURIComponent(townName + ' ' + townType)}%2C%20Luzerne%20County%2C%20PA!5e0!3m2!1sen!2sus!4v1753817670000!5m2!1sen!2sus`;
+  // Return specific map or fallback to generic Bethany Beach area embed for smaller towns
+  return townMaps[townKey] || `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25080.1!2d-75.0557!3d38.5390!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c1949a9a9a9a9a%3A0x9a9a9a9a9a9a9a9a!2s${encodeURIComponent(townName + ' ' + townType)}%2C%20Bethany%20Beach%20area%2C%20DE!5e0!3m2!1sen!2sus!4v1753817670000!5m2!1sen!2sus`;
 };
 
 export default function TownPage({ townName, townType }: TownPageProps) {
@@ -71,9 +71,9 @@ export default function TownPage({ townName, townType }: TownPageProps) {
   const fullTownName = `${townName} ${townType}`;
   
   // SEO optimization
-  const pageTitle = `${townName} Golf Carts - Luzerne County's Premier Dealership | Sales, Service & Rentals`;
+  const pageTitle = `${townName} Golf Carts - Bethany Beach Area's Premier Dealership | Sales, Service & Rentals`;
   const pageDescription = `Professional golf cart sales, service, and rentals in ${fullTownName}. Lackawanna County Golf Carts offers premium DENAGO and EVOLUTION electric golf carts with expert service for ${townName} residents.`;
-  const pageKeywords = `${townName} golf carts, ${fullTownName} golf cart sales, Luzerne County golf carts, electric golf carts ${townName}, golf cart service ${townName}, golf cart rentals ${townName}`;
+  const pageKeywords = `${townName} golf carts, ${fullTownName} golf cart sales, Bethany Beach area golf carts, electric golf carts ${townName}, golf cart service ${townName}, golf cart rentals ${townName}`;
   const canonicalUrl = `https://lackawannagolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
 
   const breadcrumbItems = [
@@ -100,7 +100,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                {townName} Golf Carts - Luzerne County's Premier Dealership
+                {townName} Golf Carts - Bethany Beach Area's Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
                 Professional golf cart sales, service, and rentals in {fullTownName}. 
@@ -346,7 +346,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Delivery and pickup available throughout {fullTownName} and surrounding Luzerne County areas.
+                    Delivery and pickup available throughout {fullTownName} and surrounding Bethany Beach area communities.
                   </p>
                 </CardContent>
               </Card>

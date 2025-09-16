@@ -10,7 +10,7 @@ export default function ThankYouPage() {
     <div className="min-h-screen bg-gray-50">
       <SEOHead 
         title="Thank You - Lackawanna County Golf Carts"
-        description="Thank you for contacting Lackawanna County Golf Carts. We'll respond to your inquiry within 24 hours. Serving all Luzerne County municipalities."
+        description="Thank you for contacting Bethany Golf Carts. We'll respond to your inquiry within 24 hours. Serving Bethany Beach area communities."
         keywords="thank you, contact confirmation, Lackawanna County Golf Carts, TIGON Golf Carts"
       />
       

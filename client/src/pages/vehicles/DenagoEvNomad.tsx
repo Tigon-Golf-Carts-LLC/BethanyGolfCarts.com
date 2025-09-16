@@ -13,7 +13,7 @@ export default function DenagoEvNomad() {
       <SEOHead 
         title="DENAGO® EV NOMAD - Adventure Electric Vehicle | Lackawanna County Golf Carts"
         description="Discover the DENAGO® EV NOMAD designed for outdoor adventures and off-road capability. Perfect for camping, hunting, and recreational activities."
-        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Luzerne County"
+        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Bethany Beach Delaware"
         canonicalUrl="https://lackawannagolfcarts.com/vehicles/denago-ev-nomad"
         ogImage="/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg"
         ogType="product"

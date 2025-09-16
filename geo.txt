@@ -1,110 +1,110 @@
 # Geo.txt - Geographic SEO Information
-# Lackawanna County Golf Carts - Complete Geographic Coverage
+# Bethany Golf Carts - Bethany Beach Area Coverage
 
 ## COMPLETE GEOGRAPHIC SEO INFORMATION
-Business: Lackawanna County Golf Carts
-Primary Service Area: Lackawanna County, Pennsylvania, USA
-Website: https://lackawannagolfcarts.com
-Geographic Focus: All 19 Lackawanna County municipalities
+Business: Bethany Golf Carts
+Primary Service Area: Bethany Beach Area, Delaware, USA
+Website: https://bethanygolfcarts.com
+Geographic Focus: Bethany Beach and surrounding coastal Delaware communities
 
 ## PRIMARY BUSINESS LOCATION
-Address: Lackawanna County, Pennsylvania
-County Seat: Scranton, Pennsylvania
-State: Pennsylvania (PA)
+Service Area: Bethany Beach, Delaware
+County: Sussex County, Delaware
+State: Delaware (DE)
 Country: United States of America
-Region: Northeastern Pennsylvania (NEPA)
-Zip Code Coverage: 18401-18519 (Lackawanna County range)
+Region: Delaware Shore / Coastal Delaware
+Zip Code Coverage: 19930, 19945, 19946, 19958 (Bethany Beach area range)
 
-## LACKAWANNA COUNTY GEOGRAPHIC COORDINATES
-### County Center Coordinates
-Latitude: 41.4993° N
-Longitude: -75.6649° W
-Elevation: 1,200 feet above sea level
+## BETHANY BEACH AREA GEOGRAPHIC COORDINATES
+### Bethany Beach Center Coordinates
+Latitude: 38.5390° N
+Longitude: -75.0557° W
+Elevation: 15 feet above sea level
 Time Zone: Eastern Standard Time (EST) / Eastern Daylight Time (EDT)
 UTC Offset: -5:00 (EST) / -4:00 (EDT)
 
-### County Boundaries and Coverage
-Total Area: 459 square miles (1,189 km²)
-Land Area: 458 square miles (1,186 km²)
-Water Area: 1 square mile (2.6 km²)
-Population: 215,896 (2020 Census)
-Population Density: 471 people per square mile
+### Service Area Coverage
+Primary Town: Bethany Beach
+County: Sussex County, Delaware
+Total Service Area: Coastal Delaware communities
+Population: 1,100+ (Bethany Beach) + surrounding communities
+Location: Atlantic Ocean coastline, Delaware shore
 
-## COMPLETE MUNICIPALITY COVERAGE (19 LOCATIONS)
+## COMPLETE BETHANY BEACH AREA COVERAGE (12 LOCATIONS)
 
-### CITY (1)
-**Scranton** (County Seat)
-- Coordinates: 41.4090° N, 75.6624° W
-- Population: 76,328 (2020 Census)
-- Zip Codes: 18503, 18504, 18505, 18508, 18509, 18510, 18515, 18519
-- Major Areas: Downtown, North Scranton, West Side, South Side, East Mountain
+### PRIMARY TOWN
+**Bethany Beach** (Primary Service Location)
+- Coordinates: 38.5390° N, 75.0557° W
+- Population: 1,100+ (2020 Census)
+- Zip Code: 19930
+- Major Areas: Beach District, Residential Areas, Commercial District
 - Golf Cart Services: Sales, rentals, service, parts, street-legal conversions
 
-### BOROUGHS (11)
-**Archbald**
-- Coordinates: 41.4981° N, 75.5355° W
-- Population: 7,179
-- Zip Code: 18403
+### SURROUNDING COMMUNITIES (11)
+**South Bethany**
+- Coordinates: 38.5167° N, 75.0557° W
+- Population: 450+
+- Zip Code: 19930
 - Golf Cart Services: Sales, service, residential rentals
 
-**Carbondale**  
-- Coordinates: 41.5742° N, 75.5024° W
-- Population: 8,828
-- Zip Code: 18407
+**Fenwick Island**  
+- Coordinates: 38.4667° N, 75.0557° W
+- Population: 380+
+- Zip Code: 19944
 - Golf Cart Services: Sales, rentals, maintenance, parts
 
-**Clarks Summit**
-- Coordinates: 41.4887° N, 75.7188° W  
-- Population: 5,116
-- Zip Code: 18411
+**Ocean View**
+- Coordinates: 38.5390° N, 75.0890° W  
+- Population: 2,000+
+- Zip Code: 19970
 - Golf Cart Services: Premium sales, rentals, custom modifications
 
-**Dalton**
-- Coordinates: 41.5334° N, 75.7285° W
-- Population: 1,234
-- Zip Code: 18414
+**Millville**
+- Coordinates: 38.5500° N, 75.1500° W
+- Population: 550+
+- Zip Code: 19967
 - Golf Cart Services: Rural sales, utility carts, service
 
-**Jermyn**
-- Coordinates: 41.5298° N, 75.5471° W
-- Population: 2,169  
-- Zip Code: 18433
+**Dagsboro**
+- Coordinates: 38.5500° N, 75.2400° W
+- Population: 900+  
+- Zip Code: 19939
 - Golf Cart Services: Residential sales, rentals, maintenance
 
-**Jessup**
-- Coordinates: 41.4681° N, 75.5635° W
-- Population: 4,532
-- Zip Code: 18434
+**Frankford**
+- Coordinates: 38.5200° N, 75.2300° W
+- Population: 850+
+- Zip Code: 19945
 - Golf Cart Services: Commercial sales, fleet rentals, service
 
-**Moosic**
-- Coordinates: 41.3595° N, 75.7374° W
-- Population: 5,719
-- Zip Code: 18507
-- Golf Cart Services: Sales, rentals, entertainment venue support
+**Selbyville**
+- Coordinates: 38.4600° N, 75.2200° W
+- Population: 2,400+
+- Zip Code: 19975
+- Golf Cart Services: Sales, rentals, service support
 
-**Moscow**
-- Coordinates: 41.3370° N, 75.5196° W
-- Population: 1,981
-- Zip Code: 18444
+**Bethel**
+- Coordinates: 38.5800° N, 75.6100° W
+- Population: 180+
+- Zip Code: 19931
 - Golf Cart Services: Rural sales, off-road models, service
 
-**Old Forge**
-- Coordinates: 41.3648° N, 75.7377° W
-- Population: 8,313
-- Zip Code: 18518
-- Golf Cart Services: Sales, rentals, street-legal conversions
+**Dewey Beach**
+- Coordinates: 38.6931° N, 75.0793° W
+- Population: 340+
+- Zip Code: 19971
+- Golf Cart Services: Sales, rentals, beach area conversions
 
-**Olyphant**
-- Coordinates: 41.4659° N, 75.6021° W
-- Population: 5,151
-- Zip Code: 18447
+**Rehoboth Beach**
+- Coordinates: 38.7212° N, 75.0760° W
+- Population: 1,100+
+- Zip Code: 19971
 - Golf Cart Services: Residential sales, service, parts
 
-**Taylor**
-- Coordinates: 41.3987° N, 75.7099° W
-- Population: 6,263
-- Zip Code: 18517
+**Lewes**
+- Coordinates: 38.7742° N, 75.1395° W
+- Population: 3,300+
+- Zip Code: 19958
 - Golf Cart Services: Sales, commercial rentals, maintenance
 
 ### TOWNSHIPS (7)
@@ -162,7 +162,7 @@ Population Density: 471 people per square mile
 - North: Susquehanna County
 - East: Pike County, Wayne County  
 - South: Monroe County
-- Southwest: Carbon County, Luzerne County
+- Southwest: Inland Sussex County, Delaware
 - West: Wyoming County
 
 ### Major Transportation Routes

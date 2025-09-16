@@ -453,7 +453,7 @@ export default function EvolutionPage() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-4 text-gray-900">
-                Why Choose EVOLUTION in Luzerne County?
+                Why Choose EVOLUTION in the Bethany Beach Area?
               </h2>
             </div>
 
@@ -489,7 +489,7 @@ export default function EvolutionPage() {
                 <MapPin className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Local Support</h3>
                 <p className="text-gray-600">
-                  Expert EVOLUTION service and genuine parts support right here in Luzerne County 
+                  Expert EVOLUTION service and genuine parts support right here in the Bethany Beach area 
                   with factory-trained technicians and comprehensive warranties.
                 </p>
               </div>
