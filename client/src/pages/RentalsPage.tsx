@@ -234,7 +234,7 @@ export default function RentalsPage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-8 text-gray-900">
-                Why Choose Lackawanna County Golf Cart Rentals?
+                Why Choose Bethany Golf Cart Rentals?
               </h2>
             </div>
 

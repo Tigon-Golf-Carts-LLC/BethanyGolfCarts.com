@@ -42,10 +42,14 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Bethany Golf Carts - Premier Golf Cart Dealership Since 2008"
-        description="Learn about Bethany Golf Carts, Delaware's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        title="About Bethany Golf Carts"
+        description="Learn about Bethany Golf Carts, Delaware's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service. Call 1-844-844-6638."
         keywords="about Bethany Golf Carts, golf cart dealership Delaware, Denago Evolution dealer, golf cart service team"
         canonicalUrl="https://bethanygolfcarts.com/about"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <AllSchemas 
         pageType="about" 
@@ -84,12 +88,12 @@ export default function AboutPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("about")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            About Lackawanna County Golf Carts
+            About Bethany Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Since 2008, we've been Lackawanna County's premier destination for premium golf carts, 
-            exceptional service, and unmatched customer care. Serving all 39 municipalities 
-            across northeastern Pennsylvania with pride and professionalism.
+            Since 2008, we've been Delaware's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all Bethany Beach area 
+            communities across coastal Delaware with pride and professionalism.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">

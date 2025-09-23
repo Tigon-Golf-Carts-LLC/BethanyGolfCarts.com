@@ -226,12 +226,14 @@ export default function EvolutionPage() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION Golf Carts Sussex County | Premium Electric Vehicles Delaware"
-        description="Discover EVOLUTION golf carts in Sussex County, Delaware. Complete lineup of D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN, and D6 MAX series. Expert sales & service."
+        title="EVOLUTION®"
+        description="Discover EVOLUTION golf carts in Delaware's Bethany Beach area. Complete lineup of D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN, and D6 MAX series with expert sales & service. Call 1-844-844-6638."
         keywords="EVOLUTION golf carts Bethany Beach area, electric golf carts coastal Delaware, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales Delaware, Bethany Beach"
         canonicalUrl="https://bethanygolfcarts.com/evolution"
         ogImage="/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg"
         ogType="product.group"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
 
       <div className="min-h-screen bg-gray-50">

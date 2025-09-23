@@ -112,12 +112,14 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Bethany Golf Carts - Sales & Service"
-        description="Contact Bethany Golf Carts for sales, service, and support throughout the Bethany Beach area. Main: 1-844-844-6638. Serving Bethany Beach, Fenwick Island, Ocean View, and surrounding coastal communities."
+        title="Contact Bethany Golf Carts"
+        description="Contact Bethany Golf Carts for sales, service, and support throughout the Bethany Beach area. Serving Bethany Beach, Fenwick Island, Ocean View, and surrounding coastal communities. Call 1-844-844-6638."
         keywords="contact Bethany golf carts, golf cart sales Bethany Beach, Bethany Beach golf cart service, Bethany showroom"
         canonicalUrl="https://bethanygolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
 
       <div className="min-h-screen bg-gray-50">

@@ -138,12 +138,14 @@ export default function DenagoPage() {
   return (
     <>
       <SEOHead 
-        title="DENAGO Electric Golf Carts Sussex County | Premium Off-Road Vehicles Delaware"
-        description="Discover DENAGO electric golf carts in Sussex County, Delaware. Premium EV CITY, EV NOMAD, and EV ROVER series with advanced all-wheel drive technology. Sales, service & delivery."
+        title="DENAGO®"
+        description="Discover DENAGO electric golf carts in Delaware's Bethany Beach area. Premium EV CITY, EV NOMAD, and EV ROVER series with advanced all-wheel drive technology, expert sales, service & delivery. Call 1-844-844-6638."
         keywords="DENAGO golf carts Bethany Beach area, electric golf carts coastal Delaware, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts, Bethany Beach"
         canonicalUrl="https://bethanygolfcarts.com/denago"
         ogImage="/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg"
         ogType="product.group"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
 
       <div className="min-h-screen bg-gray-50">

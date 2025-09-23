@@ -39,12 +39,14 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Bethany Golf Carts Showroom | Premier Delaware Golf Cart Dealer"
-        description="Visit Bethany Golf Carts, Delaware's premier golf cart showroom. Complete DENAGO and EVOLUTION lineup serving all Bethany Beach area municipalities from Bethany Beach to Ocean View."
+        title="Bethany Golf Carts Delaware Showroom"
+        description="Visit Bethany Golf Carts, Delaware's premier golf cart showroom. Complete DENAGO and EVOLUTION lineup serving all Bethany Beach area municipalities from Bethany Beach to Ocean View. Call 1-844-844-6638."
         keywords="Bethany golf carts showroom, golf cart dealership Delaware, DENAGO EVOLUTION Bethany Beach area, Delaware golf cart sales, Bethany Beach"
         canonicalUrl="https://bethanygolfcarts.com/showroom"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png"
         ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}

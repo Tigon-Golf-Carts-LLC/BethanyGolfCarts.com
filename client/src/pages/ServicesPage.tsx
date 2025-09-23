@@ -87,10 +87,14 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Lackawanna County Golf Cart Services - Expert Maintenance & Repair in PA"
-        description="Professional golf cart maintenance, repair, customization, and warranty services in Lackawanna County, Pennsylvania. Certified technicians, quality parts, and comprehensive care."
-        keywords="golf cart service Lackawanna County PA, golf cart repair Pennsylvania, golf cart maintenance, battery service, customization"
-        canonicalUrl="https://lackawannagolfcarts.com/services"
+        title="Golf Cart Services in Bethany Beach Area"
+        description="Professional golf cart maintenance, repair, customization, and warranty services in Bethany Beach area, Delaware. Certified technicians, quality parts, and comprehensive care. Call 1-844-844-6638."
+        keywords="golf cart service Bethany Beach area DE, golf cart repair Delaware, golf cart maintenance, battery service, customization"
+        canonicalUrl="https://bethanygolfcarts.com/services"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <AllSchemas 
         pageType="services" 
@@ -117,10 +121,10 @@ export default function ServicesPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("services")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-              Golf Cart Services in Lackawanna County
+              Golf Cart Services in Bethany Beach Area
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Professional maintenance, repair, and customization services for all golf cart brands throughout Lackawanna County, Pennsylvania.
+              Professional maintenance, repair, and customization services for all golf cart brands throughout Bethany Beach area, Delaware.
             </p>
           <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
             Schedule Service
