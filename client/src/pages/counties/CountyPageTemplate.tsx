@@ -49,12 +49,14 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | Delaware Golf Carts - All ${name} Towns & Cities`}
-        description={`Professional golf cart sales, rentals, and service throughout ${name}, Delaware. DENAGO and EVOLUTION electric vehicles with expert service in all ${municipalities.length} municipalities.`}
+        title={`${name} Golf Carts`}
+        description={`Professional golf cart sales, rentals, and service throughout ${name}, Delaware. DENAGO and EVOLUTION electric vehicles with expert service in all ${municipalities.length} municipalities. Call 1-844-844-6638.`}
         keywords={`${name} golf carts, Delaware golf cart sales, ${name} golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Delaware golf carts`}
-        canonicalUrl={`https://delawaregolfcarts.com${county.url}`}
+        canonicalUrl={`https://bethanygolfcarts.com${county.url}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
         ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
 
       <div className="min-h-screen bg-gray-50">

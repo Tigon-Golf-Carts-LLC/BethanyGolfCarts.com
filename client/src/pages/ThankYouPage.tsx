@@ -9,9 +9,14 @@ export default function ThankYouPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead 
-        title="Thank You - Lackawanna County Golf Carts"
-        description="Thank you for contacting Bethany Golf Carts. We'll respond to your inquiry within 24 hours. Serving Bethany Beach area communities."
-        keywords="thank you, contact confirmation, Lackawanna County Golf Carts, TIGON Golf Carts"
+        title="Thank You!"
+        description="Thank you for contacting Bethany Golf Carts. We'll respond to your inquiry within 24 hours. Serving Bethany Beach area communities. Call 1-844-844-6638."
+        keywords="thank you, contact confirmation, Bethany Golf Carts, Bethany Beach area"
+        canonicalUrl="https://bethanygolfcarts.com/thank-you"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}
@@ -24,7 +29,7 @@ export default function ThankYouPage() {
             Thank You!
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            We've received your message and appreciate your interest in Lackawanna County Golf Carts.
+            We've received your message and appreciate your interest in Bethany Golf Carts.
             Our team will respond to your inquiry soon.
           </p>
         </div>

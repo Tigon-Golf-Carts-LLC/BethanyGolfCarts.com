@@ -56,10 +56,14 @@ export default function InventoryPage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Lackawanna County Golf Carts | New Electric Golf Carts PA"
-        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Lackawanna County, Pennsylvania with expert service."
-        keywords="golf cart inventory Lackawanna County PA, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts Pennsylvania"
-        canonicalUrl="https://lackawannagolfcarts.com/inventory"
+        title="Golf Cart Inventory"
+        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Bethany Beach area, Delaware with expert service. Call 1-844-844-6638."
+        keywords="golf cart inventory Bethany Beach area DE, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts Delaware"
+        canonicalUrl="https://bethanygolfcarts.com/inventory"
+        ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <AllSchemas 
         pageType="inventory" 
