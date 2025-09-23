@@ -8,6 +8,8 @@ interface SEOHeadProps {
   townName?: string;
   ogImage?: string;
   ogType?: string;
+  ogImageWidth?: string;
+  ogImageHeight?: string;
 }
 
 export default function SEOHead({ 
@@ -17,7 +19,9 @@ export default function SEOHead({
   canonicalUrl,
   townName,
   ogImage = "/attached_assets/Bethany Golf Carts (1)_1756297113951.png",
-  ogType = "website"
+  ogType = "website",
+  ogImageWidth = "1200",
+  ogImageHeight = "630"
 }: SEOHeadProps) {
   useEffect(() => {
     // Set page title
@@ -98,6 +102,8 @@ export default function SEOHead({
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
     updateOGTag("og:image", `https://bethanygolfcarts.com${ogImage}`);
+    updateOGTag("og:image:width", ogImageWidth);
+    updateOGTag("og:image:height", ogImageHeight);
     updateOGTag("og:site_name", "Bethany Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
