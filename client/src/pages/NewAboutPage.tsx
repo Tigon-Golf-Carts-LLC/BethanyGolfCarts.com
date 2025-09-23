@@ -62,12 +62,14 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Delaware Golf Carts - Your Premier Delaware Golf Cart Dealer"
-        description="Learn about Delaware Golf Carts, Delaware's trusted golf cart dealer serving all Delaware counties with premium DENAGO and EVOLUTION vehicles since 2010."
+        title="About Delaware Golf Carts"
+        description="Learn about Delaware Golf Carts, Delaware's trusted dealer serving all counties with premium DENAGO and EVOLUTION vehicles since 2010. Call 1-844-844-6638."
         keywords="Delaware golf carts, about us, golf cart dealer Delaware, DENAGO dealer, EVOLUTION dealer, New Castle Kent Sussex County"
-        canonicalUrl="https://delawaregolfcarts.com/about"
+        canonicalUrl="https://bethanygolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       <div className="min-h-screen bg-gray-50">

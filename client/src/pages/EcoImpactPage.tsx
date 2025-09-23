@@ -1,9 +1,9 @@
-import { Helmet } from "react-helmet-async";
 import EcoImpactCalculator from "@/components/EcoImpactCalculator";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Leaf, Zap, TreePine, Recycle, Globe, Wind } from "lucide-react";
 import AllSchemas from "@/components/schema/AllSchemas";
+import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function EcoImpactPage() {
@@ -65,30 +65,16 @@ export default function EcoImpactPage() {
 
   return (
     <>
-      {/* SEO Head */}
-      <Helmet>
-        <title>Eco-Impact Calculator - Environmental Benefits | Lackawanna County Golf Carts</title>
-        <meta 
-          name="description" 
-          content="Calculate your environmental impact and savings with electric golf carts. See CO₂ reduction, fuel savings, and carbon offset benefits. Free eco-impact calculator for Bethany Beach area." 
-        />
-        <meta 
-          name="keywords" 
-          content="eco impact calculator, electric golf cart environmental benefits, carbon footprint reduction, CO2 savings, sustainable transportation Bethany Beach Delaware, green golf carts coastal Delaware" 
-        />
-        <link rel="canonical" href="https://lackawannagolfcarts.com/eco-impact" />
-        
-        {/* Open Graph */}
-        <meta property="og:title" content="Eco-Impact Calculator - Calculate Your Environmental Savings" />
-        <meta property="og:description" content="See how much CO₂, fuel, and money you save by choosing electric golf carts. Interactive calculator with real environmental data." />
-        <meta property="og:url" content="https://lackawannagolfcarts.com/eco-impact" />
-        <meta property="og:type" content="website" />
-        
-        {/* Twitter Card */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Eco-Impact Calculator - Environmental Golf Cart Benefits" />
-        <meta name="twitter:description" content="Calculate your environmental impact with our free eco-impact calculator for electric golf carts." />
-      </Helmet>
+      <SEOHead 
+        title="Calculate Your Environmental Impact"
+        description="Calculate your environmental impact and savings with electric golf carts. See CO₂ reduction, fuel savings, and carbon offset benefits. Free calculator. Call 1-844-844-6638."
+        keywords="eco impact calculator, electric golf cart environmental benefits, carbon footprint reduction, CO2 savings, sustainable transportation Bethany Beach Delaware, green golf carts coastal Delaware"
+        canonicalUrl="https://bethanygolfcarts.com/eco-impact"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
+      />
 
       {/* Schema Markup */}
       <AllSchemas 

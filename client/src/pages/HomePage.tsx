@@ -24,12 +24,14 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Bethany Golf Carts - Premier Electric Golf Cart Dealership in Bethany Beach Delaware"
-        description="Discover premium electric golf carts from Denago and Evolution at Bethany Golf Carts. Expert sales, service, rentals, and financing throughout Bethany Beach Delaware and surrounding beach communities."
+        title="Bethany Golf Carts - Premier Beach Community Dealership"
+        description="Discover premium electric golf carts from Denago and Evolution at Bethany Golf Carts serving Delaware's coast. Expert sales, service, rentals, and financing. Call 1-844-844-6638."
         keywords="golf carts Bethany Beach, electric golf carts Bethany Delaware, Denago golf carts, Evolution golf carts, Bethany Beach golf cart sales service rentals, Fenwick Island Ocean View"
         canonicalUrl="https://bethanygolfcarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <AllSchemas 
         pageType="home" 

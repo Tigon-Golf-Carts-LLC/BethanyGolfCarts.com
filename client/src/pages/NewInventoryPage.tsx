@@ -46,12 +46,14 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Bethany Golf Carts"
-        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Sussex County, Delaware."
+        title="Golf Cart Inventory"
+        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle in Sussex County, Delaware. Call 1-844-844-6638."
         keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Sussex County golf carts, Delaware golf carts"
         canonicalUrl="https://bethanygolfcarts.com/inventory"
         ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
         ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       <div className="min-h-screen bg-gray-50">
