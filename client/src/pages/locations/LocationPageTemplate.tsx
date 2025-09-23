@@ -47,12 +47,14 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Bethany Beach Delaware`}
-        description={`Professional golf cart sales, rentals, and service in ${name}, Delaware. DENAGO and EVOLUTION electric vehicles with expert service throughout the Bethany Beach area.`}
+        title={`${name} Golf Carts`}
+        description={`Professional golf cart sales, rentals, and service in ${name}, Delaware. DENAGO and EVOLUTION electric vehicles with expert service throughout the Bethany Beach area. Call 1-844-844-6638.`}
         keywords={`${name} golf carts, ${slug} golf cart sales, Bethany Beach golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Bethany Beach area golf carts`}
         canonicalUrl={`https://bethanygolfcarts.com${municipality.url}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
         ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
 
       <div className="min-h-screen bg-gray-50">
