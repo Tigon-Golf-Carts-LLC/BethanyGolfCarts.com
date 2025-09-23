@@ -5,9 +5,14 @@ export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Bethany Golf Carts"
-        description="Learn how to provide feedback to Bethany Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Delaware."
+        title="Feedback Policy"
+        description="Learn how to provide feedback to Bethany Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Delaware. Call 1-844-844-6638."
         keywords="feedback policy, customer feedback, Bethany golf carts, customer service policy"
+        canonicalUrl="https://bethanygolfcarts.com/policies/feedback"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

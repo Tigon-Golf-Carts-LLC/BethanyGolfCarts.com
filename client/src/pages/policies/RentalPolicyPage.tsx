@@ -5,9 +5,14 @@ export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Bethany Golf Carts"
-        description="Complete golf cart rental policy for Bethany Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Delaware golf cart rentals."
+        title="Rental Policy"
+        description="Complete golf cart rental policy for Bethany Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Delaware golf cart rentals. Call 1-844-844-6638."
         keywords="rental policy, golf cart rental, Bethany Beach rentals, Delaware golf cart rental policy"
+        canonicalUrl="https://bethanygolfcarts.com/policies/rental"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

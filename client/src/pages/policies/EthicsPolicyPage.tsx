@@ -5,9 +5,14 @@ export default function EthicsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Ethics Policy | Bethany Golf Carts"
-        description="Learn about Bethany Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Delaware."
+        title="Ethics Policy"
+        description="Learn about Bethany Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Delaware. Call 1-844-844-6638."
         keywords="ethics policy, business ethics, Bethany golf carts, code of conduct Delaware"
+        canonicalUrl="https://bethanygolfcarts.com/policies/ethics"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

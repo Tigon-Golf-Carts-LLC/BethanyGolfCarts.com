@@ -5,9 +5,14 @@ export default function CorrectionsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Corrections Policy | Bethany Golf Carts"
-        description="Learn about Bethany Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
+        title="Corrections Policy"
+        description="Learn about Bethany Golf Carts' commitment to accuracy and our process for handling corrections to published content and information. Call 1-844-844-6638."
         keywords="corrections policy, content accuracy, Bethany golf carts, information corrections"
+        canonicalUrl="https://bethanygolfcarts.com/policies/corrections"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

@@ -4,9 +4,14 @@ export function TermsOfServicePage() {
   return (
     <>
       <SEOHead 
-        title="Terms of Service | Bethany Golf Carts"
-        description="Terms of Service for Bethany Golf Carts. Review our terms and conditions for purchasing golf carts, rental services, and using our website."
+        title="Terms of Service"
+        description="Terms of Service for Bethany Golf Carts. Review our terms and conditions for purchasing golf carts, rental services, and using our website. Call 1-844-844-6638."
         keywords="terms of service, terms and conditions, golf cart purchase, rental agreement, Bethany Golf Carts"
+        canonicalUrl="https://bethanygolfcarts.com/terms"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

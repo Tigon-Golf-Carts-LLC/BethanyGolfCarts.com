@@ -5,9 +5,14 @@ export default function StoragePolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Storage Policy | Bethany Golf Carts"
-        description="Learn about golf cart storage services and policies at Bethany Golf Carts. Seasonal storage, maintenance, and security information for Delaware customers."
+        title="Storage Policy"
+        description="Learn about golf cart storage services and policies at Bethany Golf Carts. Seasonal storage, maintenance, and security information for Delaware customers. Call 1-844-844-6638."
         keywords="golf cart storage, storage policy, Bethany Beach storage, Delaware golf cart storage"
+        canonicalUrl="https://bethanygolfcarts.com/policies/storage"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

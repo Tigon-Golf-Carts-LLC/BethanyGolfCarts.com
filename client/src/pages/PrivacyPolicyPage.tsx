@@ -4,9 +4,14 @@ export function PrivacyPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Privacy Policy | Bethany Golf Carts"
-        description="Privacy Policy for Bethany Golf Carts. Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts."
+        title="Privacy Policy"
+        description="Privacy Policy for Bethany Golf Carts. Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts. Call 1-844-844-6638."
         keywords="privacy policy, data protection, personal information, Bethany Golf Carts"
+        canonicalUrl="https://bethanygolfcarts.com/privacy"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

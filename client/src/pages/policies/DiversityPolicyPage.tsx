@@ -5,9 +5,14 @@ export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Bethany Golf Carts"
-        description="Learn about Bethany Golf Carts' commitment to diversity, equity, and inclusion in our Delaware workplace and customer service practices."
+        title="Diversity & Inclusion Policy"
+        description="Learn about Bethany Golf Carts' commitment to diversity, equity, and inclusion in our Delaware workplace and customer service practices. Call 1-844-844-6638."
         keywords="diversity policy, equity inclusion, Bethany golf carts, workplace diversity Delaware"
+        canonicalUrl="https://bethanygolfcarts.com/policies/diversity"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}
@@ -59,7 +64,7 @@ export default function DiversityPolicyPage() {
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Protected Characteristics</h2>
-              <p className="mb-4">Lackawanna County Golf Carts prohibits discrimination based on:</p>
+              <p className="mb-4">Bethany Golf Carts prohibits discrimination based on:</p>
               <ul className="list-disc pl-6 mb-6">
                 <li>Race, color, and ethnicity</li>
                 <li>National origin and ancestry</li>

@@ -5,9 +5,14 @@ export default function PublishingPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Publishing Policy | Bethany Golf Carts"
-        description="Learn about Bethany Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Delaware website."
+        title="Publishing Policy"
+        description="Learn about Bethany Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Delaware website. Call 1-844-844-6638."
         keywords="publishing policy, content policy, Bethany golf carts, editorial guidelines"
+        canonicalUrl="https://bethanygolfcarts.com/policies/publishing"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

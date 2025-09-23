@@ -5,9 +5,14 @@ export default function DeliveryPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Delivery Policy | Bethany Golf Carts"
-        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in the Bethany Beach area, Delaware. Free delivery zones and scheduling information."
+        title="Delivery Policy"
+        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in the Bethany Beach area, Delaware. Free delivery zones and scheduling information. Call 1-844-844-6638."
         keywords="delivery policy, golf cart delivery, Bethany Beach delivery, Delaware golf cart shipping"
+        canonicalUrl="https://bethanygolfcarts.com/policies/delivery"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

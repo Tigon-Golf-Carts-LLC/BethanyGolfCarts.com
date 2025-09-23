@@ -5,9 +5,14 @@ export default function StaffingReportPage() {
   return (
     <>
       <SEOHead 
-        title="Staffing Report | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania."
-        keywords="staffing report, employment, Lackawanna County golf carts, workforce Pennsylvania"
+        title="Staffing Report"
+        description="Learn about Bethany Golf Carts' staffing structure, employment practices, and workforce development in Delaware. Call 1-844-844-6638."
+        keywords="staffing report, employment, Bethany Golf Carts, workforce Delaware"
+        canonicalUrl="https://bethanygolfcarts.com/policies/staffing"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogType="website"
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}
